@@ -51,3 +51,20 @@ h3 {
   font-style: italic;
 }
 
+/* ====== TEXT ====== */
+p {
+  line-height: 1.6;
+}
+
+/* ====== SECTIONS ====== */
+.highlight-box {
+  background-color: #6B4423;
+  color: #FFFFFF;
+  padding: 1rem;
+}
+
+.form-section {
+  background-color: #F3E5D0;
+  padding: 1rem;
+}
+
